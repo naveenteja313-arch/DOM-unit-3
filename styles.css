@@ -1,0 +1,14 @@
+body {
+  font-family: Arial, sans-serif;
+  background: #e3fa18;
+}
+.container {
+  width: 300px;
+  margin: 50px auto;
+  background: rgb(228, 28, 28);
+  padding: 20px;
+  border-radius: 8px;
+}
+button {
+  margin-top: 10px;
+}
